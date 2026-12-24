@@ -1,30 +1,35 @@
-# Kalebe Szlachta - Cybersecurity and Software Engineer
-### Specialist in intrusion Detection (ML/NIDS) and Robust Software Engineering
+# Kalebe Szlachta — Portfolio
 
-## About Me
+Static, multipage portfolio for Kalebe Szlachta, a Software Engineer focused on backend systems, Cybersecurity, and Machine Learning research.
 
-I am a Software Engineer with **5 years of international experience** (Germany, France, Brazil) in software development and Data Science. I am currently focusing on **Cybersecurity** and pursuing a Master's degree. My master's research focuses on applying **Multi-GANs (multiple Generative Adversarial Networks)** to **Network Intrusion Detection Systems (NIDS)** across datasets, aiming to maintain model generalization in **cross-dataset scenarios**.
+## Structure
 
-My experience includes:
-* Developing robust automation tools (Python, C++).
-* Implementing predictive ML models (Tensorflow, Splunk).
-* Focusing on **Secure Software Development** and **Blue Team Operations**.
+```text
+/
+├── index.html
+├── experience/index.html
+├── research/multi-gan/index.html
+├── assets/css/site.css
+├── assets/js/site.js
+├── 404.html
+├── sitemap.xml
+└── robots.txt
+```
 
-## Technical Expertise
+The site uses semantic HTML, shared CSS custom properties, vanilla JavaScript, responsive layouts, accessible navigation, a persistent theme toggle, JSON-LD on the homepage, and individual SEO metadata for each page.
 
-| Domain | Key Skills |
-| :--- | :--- |
-| **Cybersecurity** | Intrusion Detection (ML), Network Threat Detection (NIDS), Secure Coding (Python, C#, Java), Threat Analysis & Mitigation. |
-| **Data Science & ML** | Python (Tensorflow), Machine Learning Model Development, Splunk & Data Visualization, Statistics, High-dimensional Data. |
-| **Software Engineering** | Python, Java, C#, C++, CI/CD Automation & Testing (JUnit, Unittest), Cloud Platforms (GCP, AWS), GIT/GitHub. |
+## Run locally
 
+From the repository root, use any static file server, for example:
 
-## Let's Connect
+```bash
+python3 -m http.server 8000
+```
 
-I am available for new opportunities in the **Cybersecurity, Data Science, and Software Engineering** fields.
+Then open <http://localhost:8000/>. The site does not require a build step or dependencies and remains compatible with GitHub Pages.
 
-| Quick Contact | Link |
-| :--- | :--- |
-| **Email** | [kalebeszlachta@gmail.com](mailto:kalebeszlachta@gmail.com) |
-| **LinkedIn** | [linkedin.com/in/kalebeszlachta/](https://www.linkedin.com/in/kalebeszlachta/) |
-| **GitHub** | [github.com/kalebers](https://github.com/kalebers) |
+## Content notes
+
+- Professional information is based on the existing portfolio content.
+- The Multi-GAN research page intentionally labels the project as in progress and does not claim unpublished datasets, metrics, results, papers, or repository links.
+- The Google Search Console verification file and existing favicon/CV assets are preserved.
